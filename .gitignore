@@ -1,0 +1,34 @@
+# macOS / Finder
+.DS_Store
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# Derleme çıktıları
+dist/
+*.app
+*.dSYM/
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+
+# Ortam ve gizli dosyalar
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+
+# Editör
+.vscode/
+.idea/
+*.swp
+
+# Analiz çıktıları
+rapor*.json
+analiz*.json
