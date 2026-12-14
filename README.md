@@ -4,6 +4,16 @@ macOS için **tamamen çevrimdışı** belge benzerliği (intihal) analiz uygula
 
 > İnternet intihali (metnin web'de olup olmadığı) değil, **belge–belge** ve **belge–havuz** benzerliği ölçer.
 
+## İndirme (hazır uygulama)
+
+Derlemeyle uğraşmak istemiyorsan: **[Releases → İntihal Analiz 1.1](https://github.com/TayronMasterq/intihal-analiz/releases/latest)**
+
+1. `IntihalAnaliz-1.1-macOS-arm64.zip` indir (832 KB, Apple Silicon)
+2. Çift tıkla, `IntihalAnaliz.app`'i **Applications** klasörüne sürükle
+3. **İlk açılışta** uygulamaya **sağ tık → Aç → Aç** — sürüm ad-hoc imzalı olduğu için macOS "geliştirici doğrulanamadı" uyarısı verir (Apple Developer sertifikası olmadan bu uyarı kaldırılamıyor)
+
+Intel Mac veya kaynaktan derlemek için aşağıdaki **Derleme** bölümüne bak.
+
 ## Ekran görüntüleri
 
 | Karşılaştırma sonucu | Eşleşen cümleler |
