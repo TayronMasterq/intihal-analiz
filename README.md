@@ -6,11 +6,36 @@ macOS için **tamamen çevrimdışı** belge benzerliği (intihal) analiz uygula
 
 ## İndirme (hazır uygulama)
 
-Derlemeyle uğraşmak istemiyorsan: **[Releases → İntihal Analiz 1.1](https://github.com/TayronMasterq/intihal-analiz/releases/latest)**
+### Uyarısız kurulum — tek satır (önerilen)
 
-1. `IntihalAnaliz-1.1-macOS-arm64.zip` indir (832 KB, Apple Silicon)
-2. Çift tıkla, `IntihalAnaliz.app`'i **Applications** klasörüne sürükle
-3. **İlk açılışta** uygulamaya **sağ tık → Aç → Aç** — sürüm ad-hoc imzalı olduğu için macOS "geliştirici doğrulanamadı" uyarısı verir (Apple Developer sertifikası olmadan bu uyarı kaldırılamıyor)
+Terminali aç, şunu çalıştır:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/TayronMasterq/intihal-analiz/main/install.sh | bash
+```
+
+Son sürümü indirir, `/Applications`'a kurar ve çalıştırma komutunu yazar. Tarayıcı kullanılmadığı
+için macOS "geliştirici doğrulanamadı" uyarısı **çıkmaz**. Farklı klasör için:
+`INSTALL_DIR=~/Applications bash install.sh`
+
+### Zip ile kurulum (tarayıcıdan)
+
+[Releases → son sürüm](https://github.com/TayronMasterq/intihal-analiz/releases/latest) sayfasından
+`IntihalAnaliz-1.1-macOS-arm64.zip` indir, çift tıkla, `IntihalAnaliz.app`'i **Applications**
+klasörüne sürükle.
+
+Tarayıcıdan indirilen dosyalara macOS **quarantine** bayrağı koyduğu için ilk açılışta
+uyarı çıkar. Geçmek için **Sistem Ayarları → Gizlilik ve Güvenlik** → aşağı in →
+"İntihalAnaliz engellendi" → **Yine de Aç** (şifre/Touch ID ister). Sonraki açılışlar normaldir.
+
+Terminali tercih edersen bayrağı tek satırla kaldırabilirsin:
+
+```bash
+xattr -dr com.apple.quarantine /Applications/IntihalAnaliz.app
+```
+
+Bu uyarının tamamen kaybolması için Apple Developer Program (99 USD/yıl) ile
+**notarization** gerekir; bu proje ücretsiz dağıtımı tercih ettiği için ad-hoc imzalıdır.
 
 Intel Mac veya kaynaktan derlemek için aşağıdaki **Derleme** bölümüne bak.
 
